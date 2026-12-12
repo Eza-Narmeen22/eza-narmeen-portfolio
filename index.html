@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eza Narmeen | Software Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Soft Pastel Mesh Background -->
+  <div class="mesh-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-badge">&lt;/&gt;</span>
+        <span>Eza <span class="brand-accent">Narmeen</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-btn">Let's Talk</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-chip">
+            <span class="dot-live"></span>
+            <span>BS Software Engineering &bull; Open to Remote Roles</span>
+          </div>
+
+          <h1>
+            Hi, I'm <span class="highlight-name">Eza Narmeen</span>
+          </h1>
+
+          <div class="type-row">
+            <span class="code-prefix">const role =</span>
+            <span class="quote">"</span><span id="typed-role"></span><span class="quote">"</span><span class="cursor">|</span>
+          </div>
+
+          <p class="hero-lead">
+            A dedicated Software Engineering undergraduate at <strong>Grand Asian University, Sialkot</strong>, passionate about clean Object-Oriented C++ design, normalized SQL databases, and structured computer networks.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="https://wa.me/923294610453?text=Assalam-o-Alaikum%20Eza!%20I%20visited%20your%20portfolio." target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <svg class="wa-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 20.2c-.151.512.326.989.838.838l3.032-.892A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+              </svg>
+              WhatsApp Me
+            </a>
+            <a href="mailto:narmeeneza@gmail.com" class="btn btn-secondary">Email Me</a>
+          </div>
+        </div>
+
+        <!-- Crisp Light-Contrast IDE Code Preview Card -->
+        <div class="hero-card-wrap">
+          <div class="ide-card">
+            <div class="ide-topbar">
+              <div class="ide-dots">
+                <span class="d-red"></span>
+                <span class="d-yellow"></span>
+                <span class="d-green"></span>
+              </div>
+              <span class="ide-tab">DeveloperProfile.cpp</span>
+            </div>
+            <div class="ide-body">
+              <pre><code><span class="c-kw">struct</span> <span class="c-type">SoftwareEngineer</span> {
+  string name = <span class="c-str">"Eza Narmeen"</span>;
+  string degree = <span class="c-str">"BS Software Engineering"</span>;
+  string uni = <span class="c-str">"Grand Asian University"</span>;
+  string matric = <span class="c-str">"AZB College"</span>;
+  string email = <span class="c-str">"narmeeneza@gmail.com"</span>;
+  string whatsapp = <span class="c-str">"+92 329 4610453"</span>;
+  <span class="c-kw">double</span> sem1_gpa = <span class="c-num">3.39</span>;
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Metrics Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-title">
+          <span class="kicker">01. ABOUT ME</span>
+          <h2>Combining Analytical Rigor with Clean Design</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="surface-card about-text">
+            <p>
+              I am pursuing my <strong>Bachelor of Science in Software Engineering</strong> at <strong>Grand Asian University, Sialkot</strong>, building upon my Intermediate in Computer Science (ICS) and Matriculation from <strong>AZB College</strong>.
+            </p>
+            <p>
+              My approach focuses on structured problem-solving, clean code architecture, and thorough verification—whether developing C++ object-oriented console applications, designing 3NF relational schemas in SQL Server, or simulating multi-subnet networks.
+            </p>
+            <div class="quick-contact-row">
+              <span><strong>Email:</strong> <a href="mailto:narmeeneza@gmail.com">narmeeneza@gmail.com</a></span>
+              <span><strong>WhatsApp / Call:</strong> <a href="tel:+923294610453">0329 4610453</a></span>
+            </div>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="surface-card metric-card">
+              <span class="metric-num">3.39</span>
+              <span class="metric-label">1st Semester GPA</span>
+            </div>
+            <div class="surface-card metric-card">
+              <span class="metric-num">4+</span>
+              <span class="metric-label">Core Engineering Projects</span>
+            </div>
+            <div class="surface-card metric-card">
+              <span class="metric-num">3NF</span>
+              <span class="metric-label">Normalized SQL Databases</span>
+            </div>
+            <div class="surface-card metric-card">
+              <span class="metric-num">C++</span>
+              <span class="metric-label">OOP &amp; Data Structures</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-title">
+          <span class="kicker">02. TECHNICAL SKILLS</span>
+          <h2>Languages, Tools &amp; Core Foundations</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="surface-card skill-card">
+            <div class="skill-badge indigo">Programming &amp; Web</div>
+            <div class="pill-group">
+              <span>C</span>
+              <span>C++ (OOP)</span>
+              <span>Data Structures</span>
+              <span>Python (Jupyter)</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+
+          <div class="surface-card skill-card">
+            <div class="skill-badge teal">Database &amp; OS</div>
+            <div class="pill-group">
+              <span>SQL Server (SSMS)</span>
+              <span>ER Diagrams</span>
+              <span>3NF Normalization</span>
+              <span>File Handling</span>
+              <span>Kali Linux (VirtualBox)</span>
+            </div>
+          </div>
+
+          <div class="surface-card skill-card">
+            <div class="skill-badge violet">Networking &amp; Logic</div>
+            <div class="pill-group">
+              <span>Cisco Packet Tracer</span>
+              <span>Subnetting &amp; Routing</span>
+              <span>Logisim</span>
+              <span>Digital Logic Design</span>
+              <span>Discrete Structures</span>
+            </div>
+          </div>
+
+          <div class="surface-card skill-card">
+            <div class="skill-badge amber">Developer Tools</div>
+            <div class="pill-group">
+              <span>Git &amp; GitHub</span>
+              <span>VS Code</span>
+              <span>Dev-C++ (MinGW)</span>
+              <span>MS Office Suite</span>
+              <span>Canva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-title">
+          <span class="kicker">03. FEATURED PROJECTS</span>
+          <h2>Academic &amp; Software Engineering Work</h2>
+        </div>
+
+        <div class="filter-row">
+          <button class="filter-pill active" data-filter="all">All Projects</button>
+          <button class="filter-pill" data-filter="cpp">C / C++</button>
+          <button class="filter-pill" data-filter="db">Database</button>
+          <button class="filter-pill" data-filter="net">Networking &amp; Logic</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="surface-card project-card" data-category="cpp">
+            <div class="project-meta">
+              <span class="tag-pill indigo">C++ &bull; OOP</span>
+              <span class="year-label">2026</span>
+            </div>
+            <h3>Automated Bus &amp; Train Ticket Reservation System</h3>
+            <p>
+              Built an Object-Oriented C++ reservation engine using a <code>BookingSystem</code> class, interactive seat availability grid, automated fare calculation, and persistent file logging.
+            </p>
+            <div class="tech-footer">
+              <span>C++</span><span>OOP</span><span>File I/O</span><span>Data Structures</span>
+            </div>
+          </article>
+
+          <article class="surface-card project-card" data-category="db">
+            <div class="project-meta">
+              <span class="tag-pill teal">SQL &bull; 3NF</span>
+              <span class="year-label">2026</span>
+            </div>
+            <h3>Blood Donation Management System</h3>
+            <p>
+              Architected a normalized relational database from specification to Entity-Relationship schema (3NF) and implemented relational SQL queries in SQL Server Management Studio.
+            </p>
+            <div class="tech-footer">
+              <span>SQL Server</span><span>ERD</span><span>3NF</span><span>DBMS</span>
+            </div>
+          </article>
+
+          <article class="surface-card project-card" data-category="net">
+            <div class="project-meta">
+              <span class="tag-pill violet">Cisco Packet Tracer</span>
+              <span class="year-label">2026</span>
+            </div>
+            <h3>Multi-Subnet Hospital Network Topology</h3>
+            <p>
+              Designed and verified a 4-subnet enterprise network connecting ICU, Reception, Lab, and ER departments using 1 router, 4 switches, and 12 workstations.
+            </p>
+            <div class="tech-footer">
+              <span>Subnetting</span><span>Static Routing</span><span>Packet Tracer</span>
+            </div>
+          </article>
+
+          <article class="surface-card project-card" data-category="net">
+            <div class="project-meta">
+              <span class="tag-pill amber">Logisim &bull; DLD</span>
+              <span class="year-label">2026</span>
+            </div>
+            <h3>Digital Logic Circuit Simulations</h3>
+            <p>
+              Constructed and tested combinational and sequential circuits, truth tables, and Boolean simplifications in Logisim for Digital Logic Design coursework.
+            </p>
+            <div class="tech-footer">
+              <span>Logisim</span><span>Boolean Algebra</span><span>Truth Tables</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-title">
+          <span class="kicker">04. EDUCATION</span>
+          <h2>Academic Qualifications</h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="surface-card edu-card">
+            <span class="edu-period">2025 &ndash; Present</span>
+            <h3>Bachelor of Science in Software Engineering</h3>
+            <h4>Grand Asian University, Sialkot</h4>
+            <p>
+              Earned a <strong>3.39 GPA</strong> in Semester 1. Studying Object-Oriented Programming, Data Structures, Database Systems, Computer Networks, Digital Logic Design, Discrete Structures, Linear Algebra, and Calculus.
+            </p>
+          </div>
+
+          <div class="surface-card edu-card">
+            <span class="edu-period">Completed 2025</span>
+            <h3>Intermediate in Computer Science (ICS)</h3>
+            <h4>Higher Secondary Education</h4>
+            <p>
+              Completed Intermediate in Computer Science (713 / 1200 marks) with core subjects in Programming Fundamentals, Mathematics, and Computer Architecture.
+            </p>
+          </div>
+
+          <div class="surface-card edu-card">
+            <span class="edu-period">Matriculation</span>
+            <h3>Matriculation (Computer Science)</h3>
+            <h4>AZB College</h4>
+            <p>
+              Completed Secondary School Certificate (Matric) in Computer Science from <strong>AZB College</strong>, building a strong foundation in computing and mathematics.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="surface-card contact-wrapper">
+          <span class="kicker">05. CONTACT</span>
+          <h2>Let's Connect &amp; Collaborate</h2>
+          <p>
+            Feel free to message me on WhatsApp, call directly, or send an email for remote internships, freelance software work, or collaborations.
+          </p>
+
+          <div class="contact-grid">
+            <!-- WhatsApp Card -->
+            <a href="https://wa.me/923294610453?text=Assalam-o-Alaikum%20Eza!%20I%20visited%20your%20portfolio." target="_blank" rel="noopener" class="contact-box wa-box">
+              <div class="icon-circle wa-circle">
+                <svg class="wa-svg-md" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 20.2c-.151.512.326.989.838.838l3.032-.892A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="box-label">WhatsApp</span>
+                <span class="box-val">+92 329 4610453</span>
+              </div>
+            </a>
+
+            <!-- Call Direct Card -->
+            <a href="tel:+923294610453" class="contact-box">
+              <div class="icon-circle indigo-circle">&#128222;</div>
+              <div>
+                <span class="box-label">Call Direct</span>
+                <span class="box-val">0329 4610453</span>
+              </div>
+            </a>
+
+            <!-- Email Card -->
+            <a href="mailto:narmeeneza@gmail.com" class="contact-box">
+              <div class="icon-circle teal-circle">&#9993;</div>
+              <div>
+                <span class="box-label">Email</span>
+                <span class="box-val">narmeeneza@gmail.com</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/923294610453?text=Assalam-o-Alaikum%20Eza!%20I%20visited%20your%20portfolio." target="_blank" rel="noopener" class="floating-wa" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 20.2c-.151.512.326.989.838.838l3.032-.892A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+    </svg>
+  </a>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 <strong>Eza Narmeen</strong> &bull; BS Software Engineering &bull; narmeeneza@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
